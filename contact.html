@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact Portal // Dhilip Kumar</title>
+  <meta name="description" content="Direct communication channels, social links, and research base map for Dhilip Kumar — Web Security Researcher & Bug Hunter.">
+  
+  <link rel="icon" href="Doc/github (Edited).jpeg" type="image/jpeg">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  
+  <!-- Leaflet Map CSS -->
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin=""/>
+  
+  <!-- Custom Cyber Design System -->
+  <link rel="stylesheet" href="src/index.css">
+</head>
+<body>
+
+  <!-- Background Cyber Grid & Glows -->
+  <div class="bg-grid-pattern"></div>
+  <div class="bg-glow-radial"></div>
+
+  <!-- Background Grid Chess Engine (Fills existing 50x50 grid cells across entire screen!) -->
+  <div id="bg-chess-grid" class="bg-chess-grid"></div>
+
+  <!-- Navigation -->
+  <nav class="navbar">
+    <div class="container nav-content">
+      <a href="index.html" class="logo">
+        <span>DHILIP <span class="text-gradient">KUMAR</span></span>
+        <span class="logo-badge">PORTAL // CONTACT</span>
+      </a>
+      
+      <ul class="nav-links" id="navLinks">
+        <li><a href="index.html#about" class="nav-link">ABOUT</a></li>
+        <li><a href="index.html#education" class="nav-link">CLEARANCE</a></li>
+        <li><a href="index.html#skills" class="nav-link">ARSENAL</a></li>
+        <li><a href="index.html#hall-of-fame" class="nav-link">HALL_OF_FAME</a></li>
+        <li><a href="index.html#resources" class="nav-link">RESOURCES</a></li>
+        <li><a href="index.html" class="nav-cta"><i class="fas fa-arrow-left"></i> RETURN_HOME</a></li>
+      </ul>
+
+      <div style="display: flex; align-items: center; gap: 1rem;">
+        <!-- Cute macOS Terminal Theme Toggle Button (Icon Only) -->
+        <button class="theme-toggle-btn icon-only" id="themeToggleBtn" title="Toggle Dark/Light Mode via macOS Terminal">
+          <i class="fas fa-moon" id="themeIcon"></i>
+        </button>
+
+        <button class="mobile-toggle" id="mobileToggle" aria-label="Toggle Navigation">
+          <i class="fas fa-bars"></i>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Contact Hero -->
+  <header class="contact-hero">
+    <div class="container">
+      <span class="section-tag">// SECURE_TRANSMISSION_CHANNELS</span>
+      <h1 class="section-title">COMMUNICATION <span class="text-gradient">PORTAL</span></h1>
+      <p class="section-desc" style="max-width: 650px; margin: 0 auto;">
+        Connect with me across verified platforms, initiate bug report discussions, or reach out for academic & research collaborations.
+      </p>
+    </div>
+  </header>
+
+  <!-- Social & Contact Cards Grid -->
+  <section class="section" style="padding-top: 20px;">
+    <div class="container">
+      <div class="contact-grid">
+        
+        <!-- X / Twitter -->
+        <div class="contact-card">
+          <div class="contact-card-top">
+            <div class="contact-icon">
+              <svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+            </div>
+            <div class="contact-info">
+              <h3>X // Twitter</h3>
+              <p class="text-mono">@vankadhilip</p>
+            </div>
+          </div>
+          <div style="display: flex; gap: 0.75rem;">
+            <a href="https://x.com/vankadhilip" target="_blank" class="btn btn-primary" style="flex: 1; justify-content: center; padding: 0.65rem;">
+              <i class="fas fa-external-link-alt"></i> Visit
+            </a>
+            <button class="copy-btn" data-copy="https://x.com/vankadhilip" style="flex: 1;">
+              <i class="fas fa-copy"></i> Copy
+            </button>
+          </div>
+        </div>
+
+        <!-- LinkedIn -->
+        <div class="contact-card">
+          <div class="contact-card-top">
+            <div class="contact-icon" style="color: #0a66c2;"><i class="fa-brands fa-linkedin-in"></i></div>
+            <div class="contact-info">
+              <h3>LinkedIn</h3>
+              <p class="text-mono">in/vanka-dhilip</p>
+            </div>
+          </div>
+          <div style="display: flex; gap: 0.75rem;">
+            <a href="https://www.linkedin.com/in/vanka-dhilip" target="_blank" class="btn btn-primary" style="flex: 1; justify-content: center; padding: 0.65rem;">
+              <i class="fas fa-external-link-alt"></i> Connect
+            </a>
+            <button class="copy-btn" data-copy="https://www.linkedin.com/in/vanka-dhilip" style="flex: 1;">
+              <i class="fas fa-copy"></i> Copy
+            </button>
+          </div>
+        </div>
+
+        <!-- GitHub -->
+        <div class="contact-card">
+          <div class="contact-card-top">
+            <div class="contact-icon"><i class="fa-brands fa-github"></i></div>
+            <div class="contact-info">
+              <h3>GitHub</h3>
+              <p class="text-mono">github.com/Dhilip-7</p>
+            </div>
+          </div>
+          <div style="display: flex; gap: 0.75rem;">
+            <a href="https://github.com/Dhilip-7" target="_blank" class="btn btn-primary" style="flex: 1; justify-content: center; padding: 0.65rem;">
+              <i class="fas fa-external-link-alt"></i> Follow
+            </a>
+            <button class="copy-btn" data-copy="https://github.com/Dhilip-7" style="flex: 1;">
+              <i class="fas fa-copy"></i> Copy
+            </button>
+          </div>
+        </div>
+
+        <!-- Email -->
+        <div class="contact-card">
+          <div class="contact-card-top">
+            <div class="contact-icon" style="color: #ea4335;"><i class="fas fa-envelope"></i></div>
+            <div class="contact-info">
+              <h3>Direct Email</h3>
+              <p class="text-mono">vankadhilip@gmail.com</p>
+            </div>
+          </div>
+          <div style="display: flex; gap: 0.75rem;">
+            <a href="mailto:vankadhilip@gmail.com" class="btn btn-primary" style="flex: 1; justify-content: center; padding: 0.65rem;">
+              <i class="fas fa-paper-plane"></i> Email
+            </a>
+            <button class="copy-btn" data-copy="vankadhilip@gmail.com" style="flex: 1;">
+              <i class="fas fa-copy"></i> Copy
+            </button>
+          </div>
+        </div>
+
+        <!-- Phone / WhatsApp -->
+        <div class="contact-card">
+          <div class="contact-card-top">
+            <div class="contact-icon" style="color: #25d366;"><i class="fas fa-phone-alt"></i></div>
+            <div class="contact-info">
+              <h3>Phone / WhatsApp</h3>
+              <p class="text-mono">+91 98765 43210</p>
+            </div>
+          </div>
+          <div style="display: flex; gap: 0.75rem;">
+            <a href="tel:+919876543210" class="btn btn-primary" style="flex: 1; justify-content: center; padding: 0.65rem;">
+              <i class="fas fa-phone"></i> Call
+            </a>
+            <button class="copy-btn" data-copy="+919876543210" style="flex: 1;">
+              <i class="fas fa-copy"></i> Copy
+            </button>
+          </div>
+        </div>
+
+        <!-- Research Base Location -->
+        <div class="contact-card">
+          <div class="contact-card-top">
+            <div class="contact-icon" style="color: #10b981;"><i class="fas fa-map-marker-alt"></i></div>
+            <div class="contact-info">
+              <h3>Research Base</h3>
+              <p class="text-mono">Visakhapatnam, A.P, India</p>
+            </div>
+          </div>
+          <div style="display: flex; gap: 0.75rem;">
+            <a href="https://maps.app.goo.gl/YCH5uUtzucYnSz8EA" target="_blank" class="btn btn-primary" style="flex: 1; justify-content: center; padding: 0.65rem;">
+              <i class="fas fa-map-marked-alt"></i> Google Maps
+            </a>
+            <button class="copy-btn" data-copy="https://maps.app.goo.gl/YCH5uUtzucYnSz8EA" style="flex: 1;">
+              <i class="fas fa-copy"></i> Copy Link
+            </button>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Free Interactive Map -->
+      <div class="map-container">
+        <div class="map-header">
+          <div>
+            <span class="section-tag">// GEOGRAPHIC_COORDINATES</span>
+            <h3 style="font-size: 1.5rem; font-weight: 700;">RESEARCH BASE // <span class="text-gradient">VISAKHAPATNAM</span></h3>
+            <p style="color: var(--text-secondary); font-size: 0.95rem;">Coordinates: 17°42'22.9"N 83°17'54.2"E // Andhra Pradesh, India</p>
+          </div>
+          <div style="display: flex; gap: 0.75rem;">
+            <a href="https://maps.app.goo.gl/YCH5uUtzucYnSz8EA" target="_blank" class="btn btn-secondary" style="padding: 0.6rem 1.2rem; font-size: 0.85rem;">
+              <i class="fas fa-external-link-alt"></i> Open in Google Maps
+            </a>
+          </div>
+        </div>
+
+        <div class="map-frame">
+          <div id="map"></div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-content">
+      <div class="logo">
+        <span>DHILIP <span class="text-gradient">KUMAR</span></span>
+      </div>
+      
+      <div class="social-links">
+        <a href="https://x.com/vankadhilip" target="_blank" class="social-icon" title="X / Twitter">
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+        </a>
+        <a href="https://www.linkedin.com/in/vanka-dhilip" target="_blank" class="social-icon" title="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+        <a href="https://github.com/Dhilip-7" target="_blank" class="social-icon" title="GitHub"><i class="fa-brands fa-github"></i></a>
+        <a href="mailto:vankadhilip@gmail.com" class="social-icon" title="Email"><i class="fas fa-envelope"></i></a>
+      </div>
+      
+      <p class="footer-text">
+        &copy; 2026 Dhilip Kumar. All systems secured. <br>
+        <span class="text-mono" style="font-size: 0.8rem; opacity: 0.7;">Built with Monochrome Cyber Aesthetics, macOS Terminal Physics & AI Chess Engine.</span>
+      </p>
+    </div>
+  </footer>
+
+  <!-- Toast Notification -->
+  <div class="toast-container">
+    <div class="toast" id="toast">
+      <i class="fas fa-info-circle text-green-400"></i>
+      <span id="toastMsg">Notification</span>
+    </div>
+  </div>
+
+  <!-- Leaflet Map JS (100% Free, Zero API Key Required) -->
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
+  
+  <!-- Custom JS Controller -->
+  <script src="src/main.js"></script>
+  <script>
+    // Initialize Interactive Cyber Map centered on exact coordinates from your Google Maps link!
+    document.addEventListener('DOMContentLoaded', () => {
+      const mapElement = document.getElementById('map');
+      if (mapElement && typeof L !== 'undefined') {
+        // Coordinates from https://maps.app.goo.gl/YCH5uUtzucYnSz8EA (Visakhapatnam, A.P)
+        const lat = 17.706371;
+        const lng = 83.298391;
+        
+        const map = L.map('map', {
+          zoomControl: false,
+          scrollWheelZoom: false
+        }).setView([lat, lng], 14);
+
+        L.control.zoom({ position: 'topright' }).addTo(map);
+
+        L.tileLayer('https://{s}.basemaps.cartocdn.com/rastertiles/voyager/{z}/{x}/{y}{r}.png', {
+          maxZoom: 19,
+          attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> &copy; <a href="https://carto.com/attributions">CARTO</a>'
+        }).addTo(map);
+
+        const customIcon = L.divIcon({
+          className: 'custom-map-marker',
+          html: '<div style="background:#10b981;width:18px;height:18px;border-radius:50%;border:3px solid #fff;box-shadow:0 0 15px #10b981;"></div>',
+          iconSize: [18, 18],
+          iconAnchor: [9, 9]
+        });
+
+        L.marker([lat, lng], { icon: customIcon }).addTo(map)
+          .bindPopup('<div style="font-family:monospace;font-weight:700;color:#070709;">DHILIP KUMAR RESEARCH BASE<br><span style="font-size:0.8em;color:#475569;">Visakhapatnam, A.P</span></div>')
+          .openPopup();
+      }
+    });
+  </script>
+</body>
+</html>

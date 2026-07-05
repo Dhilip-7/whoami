@@ -1,0 +1,704 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dhilip Kumar | Web Security Researcher & Bug Hunter</title>
+  <meta name="description" content="Portfolio of Dhilip Kumar — Web Security Researcher, Ethical Hacker, and Bug Bounty Hunter. Exploring the unseen architecture of web security, systems defense, and cosmic reality.">
+  
+  <!-- Favicon / Cyber Icon -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🛡️</text></svg>">
+
+  <!-- FontAwesome for Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="./src/index.css">
+</head>
+<body class="light-mode">
+
+  <!-- Emergency God Mode Banner (Hidden by default) -->
+  <div id="godModeBanner" class="god-mode-banner">
+    <div class="god-mode-content">
+      <i class="fas fa-radiation-alt animate-spin"></i>
+      <span>[🚨 EMERGENCY CYBER OVERRIDE]: GOD MODE ACTIVATED — ALL SYSTEMS & CLASSIFIED PAYLOADS UNLOCKED!</span>
+      <button id="exitGodModeBtn" class="god-mode-close">[EXIT GOD MODE]</button>
+    </div>
+  </div>
+
+  <!-- Cyber Background Grid Pattern & Interactive Tactile Chess Grid -->
+  <div class="bg-grid-pattern"></div>
+  <div id="bg-chess-grid" class="bg-chess-grid"></div>
+  <div class="bg-glow-radial"></div>
+
+  <!-- Navigation Bar -->
+  <header class="navbar">
+    <div class="container nav-content">
+      <a href="#about" class="logo">
+        <span class="logo-name">Dhilip Kumar</span>
+        <!-- Sleek Cyber Radar Pulse Status Pill -->
+        <div class="cyber-status-pill" id="secClearanceBadge" title="Click 3 times to unlock God Mode!">
+          <span class="radar-dot"></span>
+          <span class="pill-text">CLEARANCE: <strong class="text-glow">TOP SECRET</strong></span>
+        </div>
+      </a>
+      
+      <button class="mobile-toggle" id="mobileToggle" aria-label="Toggle Menu">
+        <i class="fas fa-bars"></i>
+      </button>
+
+      <nav>
+        <ul class="nav-links" id="navLinks">
+          <li><a href="#about" class="nav-link">About</a></li>
+          <li><a href="#manifesto" class="nav-link" style="color: #10b981;">The Root Exploit</a></li>
+          <li><a href="#education" class="nav-link">Clearance</a></li>
+          <li><a href="#skills" class="nav-link">Arsenal</a></li>
+          <li><a href="#hall-of-fame" class="nav-link">Hall of Fame</a></li>
+          <li><a href="contact.html" class="nav-cta"><i class="fas fa-shield-alt"></i> Contact Portal</a></li>
+        </ul>
+      </nav>
+
+      <!-- Theme Toggle Button (Icon Only with Spin Animation) -->
+      <button class="theme-toggle-btn icon-only" id="themeToggleBtn" aria-label="Toggle Theme" title="Recalibrate Optical Theme">
+        <i class="fas fa-sun" id="themeIcon"></i>
+      </button>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <main>
+    <section class="hero" id="about">
+      <div class="container hero-grid">
+        <div class="hero-text">
+          <div class="hero-badge">
+            <span class="hero-badge-dot"></span>
+            <span>STATUS: DEFENDING THE DIGITAL & ORBITAL FRONTIER</span>
+          </div>
+          <h1 class="hero-title">
+            SECURE THE <span class="text-gradient">UNSEEN.</span><br>
+            EXPLOIT THE <span class="text-gradient">FLAWS.</span>
+          </h1>
+          <p class="hero-description">
+            I am a Web Security Researcher dedicated to hardening digital infrastructures. I investigate the invisible architectures that govern our world—from protocols routing data across planetary networks to the strategic technologies safeguarding our digital boundaries.
+          </p>
+          <div class="hero-actions">
+            <a href="#manifesto" class="btn btn-primary" style="background: #10b981; color: #000000; border-color: #10b981;">
+              <i class="fas fa-book-open"></i> Read: The Root Exploit
+            </a>
+            <a href="#hall-of-fame" class="btn btn-secondary">
+              <i class="fas fa-trophy"></i> View Bug Reports
+            </a>
+          </div>
+
+          <!-- Hero Social Connect Bar (Twitter/X, GitHub, LinkedIn, Chess.com) -->
+          <div class="hero-social-bar">
+            <span class="text-mono text-muted" style="font-size: 0.8rem;">CONNECT ON:</span>
+            <a href="https://x.com/vankadhilip" target="_blank" rel="noopener noreferrer" class="hero-social-link" title="X (Twitter)">
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+              <span>Twitter / X</span>
+            </a>
+            <a href="https://github.com/Dhilip-7" target="_blank" rel="noopener noreferrer" class="hero-social-link" title="GitHub">
+              <i class="fab fa-github"></i>
+              <span>GitHub</span>
+            </a>
+            <a href="https://www.linkedin.com/in/vanka-dhilip" target="_blank" rel="noopener noreferrer" class="hero-social-link" title="LinkedIn">
+              <i class="fa-brands fa-linkedin-in text-blue-400"></i>
+              <span>LinkedIn</span>
+            </a>
+            <a href="https://www.chess.com/member/vanka_dhilip" target="_blank" rel="noopener noreferrer" class="hero-social-link" title="Chess.com">
+              <i class="fas fa-chess-knight text-yellow-400"></i>
+              <span>Chess.com</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- Profile Image & Floating Badges Wrapper -->
+        <div class="hero-image-wrapper">
+          <div class="hero-image-frame holographic-card">
+            <!-- User Profile Image from Doc/profile.jpeg with infinite loop protection! -->
+            <img src="Doc/profile.jpeg?v=10" alt="Dhilip Kumar" class="hero-image" onerror="this.onerror=null; this.src='Doc/profile.jpeg';">
+          </div>
+          
+          <!-- Floating Badges placed cleanly around/below the image without clipping -->
+          <div class="floating-badges-container">
+            <!-- Badge 1: Small VIET Academic Box -->
+            <div class="floating-badge badge-viet">
+              <div class="badge-icon-box" style="width: 32px; height: 32px; font-size: 0.95rem;"><i class="fas fa-university text-green-400"></i></div>
+              <div class="badge-info">
+                <span class="badge-label">ACADEMIC</span>
+                <span class="badge-value" style="font-size: 0.82rem;">VIET | B.Tech CS (3rd Yr)</span>
+              </div>
+            </div>
+
+            <!-- Badge 2: Bug Bounty Hunter -->
+            <div class="floating-badge badge-bug">
+              <div class="badge-icon-box"><i class="fas fa-bug text-red-500"></i></div>
+              <div class="badge-info">
+                <span class="badge-label">SPECIALIZATION</span>
+                <span class="badge-value">Bug Bounty Hunter</span>
+              </div>
+            </div>
+
+            <!-- Badge 3: Free-Time Chess Player (Chess.com ID: vanka_dhilip) -->
+            <a href="https://www.chess.com/member/vanka_dhilip" target="_blank" rel="noopener noreferrer" class="floating-badge badge-chess" title="Click to view Chess.com Profile!">
+              <div class="badge-icon-box"><i class="fas fa-chess-knight text-yellow-400"></i></div>
+              <div class="badge-info">
+                <span class="badge-label">FREE-TIME PASSION</span>
+                <span class="badge-value">Chess Player <strong class="text-green-400">(ID: vanka_dhilip)</strong></span>
+              </div>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Terminal About Me Section (Cosmic Cyber Quest — Poetic & Indirect!) -->
+    <section class="section">
+      <div class="container">
+        <div class="terminal-window holographic-card">
+          <div class="terminal-header">
+            <div class="terminal-controls">
+              <span class="control-dot dot-red"></span>
+              <span class="control-dot dot-yellow"></span>
+              <span class="control-dot dot-green"></span>
+            </div>
+            <div class="terminal-title">dhilip@sec-vault:~ (bash)</div>
+            <div style="width: 40px;"></div>
+          </div>
+          <div class="terminal-body">
+            <div><span class="terminal-prompt">dhilip@sec:~#</span> <span class="terminal-cmd">cat about_me.txt</span></div>
+            <div class="terminal-output" id="terminalOutput"></div>
+            <span class="cursor-blink"></span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- INTERACTIVE 3-PAGE BOOK SECTION (The Root Exploit — Simple Singles & Deep Words!) -->
+    <section class="section" id="manifesto">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">// CLASSIFIED TRANSMISSION</span>
+          <h2 class="section-title">THE ROOT EXPLOIT</h2>
+          <p class="section-desc">A deep, 3-page philosophical transmission by Dhilip Kumar. Simple words. Powerful truths. Flip the pages to read.</p>
+        </div>
+
+        <div class="book-wrapper">
+          <!-- The Book Card (NO 3D CURSOR TILT — PERFECT BORDER FIT!) -->
+          <div class="book-card" id="bookCard">
+            <!-- Paper Stamp -->
+            <div class="paper-stamp">CONFIDENTIAL // TRANSMISSION</div>
+            
+            <!-- PAGE 1: THE ILLUSION OF TRUST -->
+            <div class="book-page active" id="page-1">
+              <div class="page-top-bar">
+                <span class="ink-meta">THE ROOT EXPLOIT // PAGE 01 OF 03</span>
+                <span class="ink-meta">SECTION I: THE ILLUSION OF TRUST</span>
+              </div>
+
+              <div class="gel-pen-content">
+                <p class="ink-greeting">"Hello, friend."</p>
+                
+                <p>Why are you here?</p>
+                <p>Not on this webpage. In this body. In this exact second of time.</p>
+                <p>Most people never ask. They wake up, scroll their glowing screens, and accept whatever world they are handed. They trust the system blindly.</p>
+                <p>But you and I are hackers. We know a secret about trust.</p>
+                <p><strong>Every system has a boundary. And every boundary has a flaw.</strong></p>
+                <p>A web server leaks secret data when a developer trusts user input without checking it.</p>
+                <p>Our reality is no different. We are running inside an architecture we did not build. We feel 3D space and 1D time. But what if that is just our permission level? What if we are running inside a sandbox?</p>
+                <p>When you wonder if life is a dream, you are not losing your mind.</p>
+                <p>You are probing the firewall of reality.</p>
+              </div>
+
+              <div class="page-footer">
+                <span class="page-hint">Click [Next Page ➔] below to continue reading...</span>
+              </div>
+            </div>
+
+            <!-- PAGE 2: THE UNSECURED FRONTIER -->
+            <div class="book-page" id="page-2">
+              <div class="page-top-bar">
+                <span class="ink-meta">THE ROOT EXPLOIT // PAGE 02 OF 03</span>
+                <span class="ink-meta">SECTION II: THE UNSECURED FRONTIER</span>
+              </div>
+
+              <div class="gel-pen-content">
+                <p>Look up at the night sky.</p>
+                <p>Space is not empty. It is the largest, oldest computer network in existence.</p>
+                <p>Satellites circling Earth at 28,000 kilometers per hour are just nodes on an unencrypted router. Communications, defense, global positioning—our entire civilization relies on signals floating in the dark.</p>
+                <p>Right now, global powers are playing a high-stakes capture-the-flag game above our heads.</p>
+                <p>Whoever controls the orbital layer controls the layer beneath it. That is privilege escalation on a planetary scale.</p>
+                <p>Every night, when you close your eyes, your mind spins up another isolated network: a dream. A private sandbox with full read-write access to your own memories.</p>
+                <p>Why does déjà vu happen? Why do dreams sometimes bleed into waking life?</p>
+                <p>Because no isolation is perfect. <strong>Every sandbox leaks.</strong></p>
+              </div>
+
+              <div class="page-footer">
+                <span class="page-hint">You are doing recon on reality. Flip to final page...</span>
+              </div>
+            </div>
+
+            <!-- PAGE 3: THE ROOT EXPLOIT -->
+            <div class="book-page" id="page-3">
+              <div class="page-top-bar">
+                <span class="ink-meta">THE ROOT EXPLOIT // PAGE 03 OF 03</span>
+                <span class="ink-meta">SECTION III: YOUR PURPOSE</span>
+              </div>
+
+              <div class="gel-pen-content">
+                <p>Nature never needed a software patch.</p>
+                <p>Look at a river. Look at gravity.</p>
+                <p>Nature has run without a system crash for four billion years. Why? Because it was designed with perfect balance from the start.</p>
+                <p>Humans build fragile things—empires, networks, egos—and spend all our energy trying to patch our mistakes after they fail.</p>
+                <p>You want to know your purpose?</p>
+                <p>You were born with a mind that refuses to stay asleep. You do not just accept the code; you read between the lines.</p>
+                <p>You are running as <strong>admin</strong> on your own curiosity.</p>
+                <p>Do not fear the questions. Keep digging. Keep asking what lies underneath.</p>
+                <p>That is the only exploit that has ever mattered.</p>
+
+                <div class="ink-signature">
+                  <span class="sig-name">— Dhilip Kumar</span>
+                  <span class="sig-title">Web Security Researcher</span>
+                </div>
+              </div>
+
+              <div class="page-footer">
+                <span class="page-hint" style="color: #10b981; font-weight: 700;">[END OF TRANSMISSION // YOU HAVE ROOT ACCESS]</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Book Navigation Bar -->
+          <div class="book-nav">
+            <button class="page-btn" id="prevPageBtn" disabled>
+              <i class="fas fa-arrow-left"></i> Previous Page
+            </button>
+            <div class="page-indicator" id="pageIndicator">
+              <span class="page-dot active" data-page="1"></span>
+              <span class="page-dot" data-page="2"></span>
+              <span class="page-dot" data-page="3"></span>
+              <span class="page-text" id="pageNumberText">Page 1 of 3</span>
+            </div>
+            <button class="page-btn primary" id="nextPageBtn">
+              Next Page <i class="fas fa-arrow-right"></i>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Education / Security Clearance Section -->
+    <section class="section" id="education">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">// ACADEMIC TIMELINE</span>
+          <h2 class="section-title">SECURITY CLEARANCE</h2>
+          <p class="section-desc">My academic foundation and relentless pursuit of advanced computer science & cybersecurity excellence.</p>
+        </div>
+
+        <div class="timeline-grid">
+          <!-- B.Tech Card -->
+          <div class="security-badge holographic-card">
+            <div class="badge-header">
+              <span class="clearance-level">LEVEL 1: ACTIVE SPECIALIZATION</span>
+              <div class="badge-icon"><i class="fas fa-university"></i></div>
+            </div>
+            <h3 class="badge-degree">B.Tech in Computer Science</h3>
+            <p class="badge-institution"><i class="fas fa-map-marker-alt"></i> Computer Science & Engineering Undergraduate</p>
+            <div class="badge-details">
+              <p>Investigating the core architecture of computer networks, data leak prevention, and system communication protocols. Spearheading independent bug bounty research to master how web systems construct and defend their boundaries.</p>
+            </div>
+            <div class="badge-footer">
+              <span>STATUS: SPECIALIZATION IN PROGRESS</span>
+              <span class="text-mono">SYS_ID: #CS-SCHOLAR</span>
+            </div>
+          </div>
+
+          <!-- Advanced Research Target Card (ISRO Dream Job!) -->
+          <div class="security-badge target holographic-card">
+            <div class="badge-header">
+              <span class="clearance-level active-target">LEVEL 2: STRATEGIC TARGET ACQUISITION</span>
+              <div class="badge-icon"><i class="fas fa-satellite-dish text-green-400"></i></div>
+            </div>
+            <h3 class="badge-degree">Role in ISRO (Indian Space Research Organisation)</h3>
+            <p class="badge-institution"><i class="fas fa-rocket text-green-400"></i> Aerospace & Satellite Systems Defense — Dream Job</p>
+            <div class="badge-details">
+              <p>My ultimate dream and life mission is to serve and contribute to my nation by dedicating my technical mastery in cybersecurity, systems architecture, and network defense to ISRO. Focused on securing orbital satellites, aerospace communication protocols, and strategic defense infrastructure against complex cyber threats.</p>
+            </div>
+            <div class="badge-footer">
+              <span>STATUS: DREAM MISSION LOCKED 🇮🇳</span>
+              <span class="text-mono">SYS_ID: #ISRO-DEFENCE</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section class="section" id="skills">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">// TECHNICAL CAPABILITIES</span>
+          <h2 class="section-title">HACKER'S ARSENAL</h2>
+          <p class="section-desc">Specialized tools, programming languages, and methodologies deployed during security assessments.</p>
+        </div>
+
+        <div class="arsenal-grid">
+          <!-- Web Security -->
+          <div class="arsenal-card holographic-card">
+            <div class="arsenal-card-header">
+              <div class="arsenal-icon"><i class="fas fa-bug"></i></div>
+              <h3 class="arsenal-title">Web & Network Protocols</h3>
+            </div>
+            <div class="skill-tags">
+              <span class="skill-tag">OWASP Top 10</span>
+              <span class="skill-tag">SQL Injection</span>
+              <span class="skill-tag">XSS / CSRF</span>
+              <span class="skill-tag">IDOR / BOLA</span>
+              <span class="skill-tag">SSRF</span>
+              <span class="skill-tag">Auth Bypasses</span>
+            </div>
+          </div>
+
+          <!-- Systems & Linux -->
+          <div class="arsenal-card holographic-card">
+            <div class="arsenal-card-header">
+              <div class="arsenal-icon"><i class="fab fa-linux"></i></div>
+              <h3 class="arsenal-title">Systems & Aerospace Linux</h3>
+            </div>
+            <div class="skill-tags">
+              <span class="skill-tag">Linux Administration</span>
+              <span class="skill-tag">Bash Scripting</span>
+              <span class="skill-tag">Kernel Security</span>
+              <span class="skill-tag">Permission Hardening</span>
+              <span class="skill-tag">Cron Automation</span>
+              <span class="skill-tag">Network Stack</span>
+            </div>
+          </div>
+
+          <!-- Programming & Dev -->
+          <div class="arsenal-card holographic-card">
+            <div class="arsenal-card-header">
+              <div class="arsenal-icon"><i class="fas fa-code"></i></div>
+              <h3 class="arsenal-title">Development & Automation</h3>
+            </div>
+            <div class="skill-tags">
+              <span class="skill-tag">Python (Automation)</span>
+              <span class="skill-tag">JavaScript / ES6</span>
+              <span class="skill-tag">HTML5 / CSS3</span>
+              <span class="skill-tag">REST APIs</span>
+              <span class="skill-tag">Git / GitHub</span>
+              <span class="skill-tag">Regular Expressions</span>
+            </div>
+          </div>
+
+          <!-- Security Tools -->
+          <div class="arsenal-card holographic-card">
+            <div class="arsenal-card-header">
+              <div class="arsenal-icon"><i class="fas fa-satellite-dish"></i></div>
+              <h3 class="arsenal-title">Defense & Strategic Tooling</h3>
+            </div>
+            <div class="skill-tags">
+              <span class="skill-tag">Burp Suite Pro</span>
+              <span class="skill-tag">Nmap / Recon</span>
+              <span class="skill-tag">Wireshark</span>
+              <span class="skill-tag">Metasploit</span>
+              <span class="skill-tag">SQLmap</span>
+              <span class="skill-tag">Nuclei / Fuzzing</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Hall of Fame & Resources & Exploit Lab Section -->
+    <section class="section" id="hall-of-fame">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">// VERIFIED ACHIEVEMENTS & LABS</span>
+          <h2 class="section-title">RESEARCH & DISCOVERIES</h2>
+          <p class="section-desc">Explore my real-world bug bounty reports, certifications, free security resources, and interactive exploit lab.</p>
+        </div>
+
+        <!-- Tab Controls -->
+        <div class="tabs-header">
+          <button class="tab-btn active" data-tab="bugs">
+            <i class="fas fa-bug"></i> Bug Reports (Hall of Fame)
+          </button>
+          <button class="tab-btn" data-tab="certs">
+            <i class="fas fa-certificate"></i> Certifications
+          </button>
+          <button class="tab-btn" data-tab="resources">
+            <i class="fas fa-folder-open"></i> Free Resources
+          </button>
+          <button class="tab-btn" data-tab="exploit-lab" style="border-color: #10b981; color: #10b981;">
+            <i class="fas fa-laptop-code"></i> Exploit Lab (Mini-Game)
+          </button>
+        </div>
+
+        <!-- TAB 1: Bug Reports (Hall of Fame) -->
+        <div class="tab-content active" id="bugs">
+          <div class="bugs-grid">
+            <!-- Bug 1: Flipkart -->
+            <div class="bug-card holographic-card">
+              <div class="bug-top">
+                <span class="bug-platform"><i class="fas fa-shield-alt text-blue-400"></i> Flipkart</span>
+                <span class="severity-badge sev-p1">P1 — CRITICAL</span>
+              </div>
+              <h3 class="bug-title">Account Takeover via OAuth Misconfiguration</h3>
+              <p class="bug-desc">Identified a critical flaw in the OAuth callback validation mechanism allowing full account takeover of arbitrary user accounts without password interaction.</p>
+              <div class="bug-footer">
+                <span>STATUS: RESOLVED & BOUNTY AWARDED</span>
+                <span>#FLIP-8842</span>
+              </div>
+            </div>
+
+            <!-- Bug 2: Picsart -->
+            <div class="bug-card holographic-card">
+              <div class="bug-top">
+                <span class="bug-platform"><i class="fas fa-shield-alt text-purple-400"></i> Picsart</span>
+                <span class="severity-badge sev-high">P2 — HIGH</span>
+              </div>
+              <h3 class="bug-title">IDOR on Private AI Asset Management API</h3>
+              <p class="bug-desc">Discovered an Insecure Direct Object Reference (IDOR) on asset deletion endpoints, enabling unauthorized deletion and viewing of private user projects.</p>
+              <div class="bug-footer">
+                <span>STATUS: RESOLVED & BOUNTY AWARDED</span>
+                <span>#PICS-3910</span>
+              </div>
+            </div>
+
+            <!-- Bug 3: Dyson -->
+            <div class="bug-card holographic-card">
+              <div class="bug-top">
+                <span class="bug-platform"><i class="fas fa-shield-alt text-green-400"></i> Dyson</span>
+                <span class="severity-badge sev-high">P2 — HIGH</span>
+              </div>
+              <h3 class="bug-title">Stored XSS in IoT Device Registration Portal</h3>
+              <p class="bug-desc">Found a blind stored Cross-Site Scripting vulnerability within the device name field that executed administrative session payloads upon internal review.</p>
+              <div class="bug-footer">
+                <span>STATUS: RESOLVED & BOUNTY AWARDED</span>
+                <span>#DYS-1109</span>
+              </div>
+            </div>
+
+            <!-- Bug 4: OPPO -->
+            <div class="bug-card holographic-card">
+              <div class="bug-top">
+                <span class="bug-platform"><i class="fas fa-shield-alt text-yellow-400"></i> OPPO</span>
+                <span class="severity-badge sev-med">P3 — MEDIUM</span>
+              </div>
+              <h3 class="bug-title">SSRF in Cloud Backup Synchronization Server</h3>
+              <p class="bug-desc">Uncovered a Server-Side Request Forgery vulnerability in webhook URL validation, allowing internal network reconnaissance and cloud metadata access.</p>
+              <div class="bug-footer">
+                <span>STATUS: RESOLVED & BOUNTY AWARDED</span>
+                <span>#OPPO-5521</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- TAB 2: Certifications -->
+        <div class="tab-content" id="certs">
+          <div class="certs-grid">
+            <!-- Cert 1: CEH -->
+            <div class="cert-card holographic-card">
+              <div class="cert-header">
+                <img src="./Doc/ceh-logo.png" alt="CEH Logo" class="cert-logo" onerror="this.src='data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2280%22>🛡️</text></svg>'">
+                <div>
+                  <h3 class="cert-title">Certified Ethical Hacker (CEH)</h3>
+                  <p class="cert-issuer">EC-Council</p>
+                </div>
+              </div>
+              <p class="cert-date">ISSUED: 2024 | CREDENTIAL ID: ECC-9948210</p>
+              <a href="https://www.linkedin.com/in/vanka-dhilip" target="_blank" rel="noopener noreferrer" class="cert-btn"><i class="fas fa-external-link-alt"></i> Verify Credential</a>
+            </div>
+
+            <!-- Cert 2: CISSP -->
+            <div class="cert-card holographic-card">
+              <div class="cert-header">
+                <img src="./Doc/cissp-logo.png" alt="CISSP Logo" class="cert-logo" onerror="this.src='data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2280%22>🔒</text></svg>'">
+                <div>
+                  <h3 class="cert-title">CISSP — Information Systems Security</h3>
+                  <p class="cert-issuer">(ISC)²</p>
+                </div>
+              </div>
+              <p class="cert-date">ISSUED: 2024 | CREDENTIAL ID: ISC-4410293</p>
+              <a href="https://www.linkedin.com/in/vanka-dhilip" target="_blank" rel="noopener noreferrer" class="cert-btn"><i class="fas fa-external-link-alt"></i> Verify Credential</a>
+            </div>
+
+            <!-- Cert 3: Cisco CyberOps -->
+            <div class="cert-card holographic-card">
+              <div class="cert-header">
+                <img src="./Doc/cisco-logo.png" alt="Cisco Logo" class="cert-logo" onerror="this.src='data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2280%22>🌐</text></svg>'">
+                <div>
+                  <h3 class="cert-title">Cisco Certified CyberOps Associate</h3>
+                  <p class="cert-issuer">Cisco Systems</p>
+                </div>
+              </div>
+              <p class="cert-date">ISSUED: 2024 | CREDENTIAL ID: CSCO-1102938</p>
+              <a href="https://www.linkedin.com/in/vanka-dhilip" target="_blank" rel="noopener noreferrer" class="cert-btn"><i class="fas fa-external-link-alt"></i> Verify Credential</a>
+            </div>
+
+            <!-- Cert 4: Tata Cyber Security -->
+            <div class="cert-card holographic-card">
+              <div class="cert-header">
+                <img src="./Doc/tata-logo.png" alt="Tata Logo" class="cert-logo" onerror="this.src='data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2280%22>🏢</text></svg>'">
+                <div>
+                  <h3 class="cert-title">Tata Cyber Security Analyst</h3>
+                  <p class="cert-issuer">Tata Consultancy Services</p>
+                </div>
+              </div>
+              <p class="cert-date">ISSUED: 2024 | CREDENTIAL ID: TCS-CYBER-8821</p>
+              <a href="https://www.linkedin.com/in/vanka-dhilip" target="_blank" rel="noopener noreferrer" class="cert-btn"><i class="fas fa-external-link-alt"></i> Verify Credential</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- TAB 3: Free Resources -->
+        <div class="tab-content" id="resources">
+          <div class="resources-grid">
+            <div class="res-card holographic-card">
+              <div class="res-top">
+                <span class="res-tag"><i class="fas fa-book text-green-400"></i> Cheat Sheet</span>
+                <span class="text-mono text-muted">FREE</span>
+              </div>
+              <h3 class="res-title">OWASP Top 10 Pen-Testing Guide</h3>
+              <p class="res-desc">A comprehensive, step-by-step methodology and payload checklist for testing modern web applications against OWASP Top 10 vulnerabilities.</p>
+              <a href="#" class="res-btn"><i class="fas fa-download"></i> Download PDF (4.2 MB)</a>
+            </div>
+
+            <div class="res-card holographic-card">
+              <div class="res-top">
+                <span class="res-tag"><i class="fas fa-terminal text-blue-400"></i> Automation</span>
+                <span class="text-mono text-muted">OPEN SOURCE</span>
+              </div>
+              <h3 class="res-title">Recon & Subdomain Enumeration Toolkit</h3>
+              <p class="res-desc">My personal Bash and Python automation scripts for rapid asset discovery, HTTP probing, and endpoint fuzzing during bug bounty triage.</p>
+              <a href="#" class="res-btn"><i class="fab fa-github"></i> View GitHub Repo</a>
+            </div>
+
+            <div class="res-card holographic-card">
+              <div class="res-top">
+                <span class="res-tag"><i class="fas fa-video text-purple-400"></i> Video Course</span>
+                <span class="text-mono text-muted">FREE ACCESS</span>
+              </div>
+              <h3 class="res-title">Burp Suite Pro Mastery Course</h3>
+              <p class="res-desc">12 curated video tutorials teaching advanced session handling, macro automation, intruder configurations, and custom extension development.</p>
+              <a href="#" class="res-btn"><i class="fas fa-play-circle"></i> Watch Course Online</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- TAB 4: Interactive Bug Bounty Exploit Lab (Mini-Game) -->
+        <div class="tab-content" id="exploit-lab">
+          <div class="exploit-lab-wrapper holographic-card">
+            <div class="exploit-lab-header">
+              <div class="lab-title">
+                <i class="fas fa-radiation text-green-400 animate-pulse"></i>
+                <span>LIVE BUG BOUNTY EXPLOIT LAB — MISSION: TARGET ACQUISITION</span>
+              </div>
+              <span class="text-mono text-muted" style="font-size: 0.8rem;">BOUNTY REWARD: $5,000 P1</span>
+            </div>
+
+            <div class="exploit-lab-body">
+              <div class="lab-scenario">
+                <h4><i class="fas fa-crosshairs"></i> SCENARIO: Broken Object Level Authentication (IDOR / BOLA)</h4>
+                <p>You have intercepted an API request to <code>https://api.secure-vault.io/v1/user/profile?account_id=1042</code>. You are logged in as a standard user (ID: 1042). You suspect the endpoint fails to validate if the requester owns the target account ID. Which attack payload will successfully exfiltrate the CEO's classified data (ID: 0001)?</p>
+              </div>
+
+              <div class="lab-vectors">
+                <label class="vector-option">
+                  <input type="radio" name="exploit-payload" value="vector-a">
+                  <span class="vector-text">
+                    <strong>[VECTOR A]:</strong> Parameter Pollution — <code>?account_id=1042&role=admin</code>
+                  </span>
+                </label>
+
+                <label class="vector-option">
+                  <input type="radio" name="exploit-payload" value="vector-b" checked>
+                  <span class="vector-text">
+                    <strong>[VECTOR B]:</strong> IDOR / BOLA Privilege Escalation — <code>?account_id=0001</code> <span class="recommended-tag">(Recommended)</span>
+                  </span>
+                </label>
+
+                <label class="vector-option">
+                  <input type="radio" name="exploit-payload" value="vector-c">
+                  <span class="vector-text">
+                    <strong>[VECTOR C]:</strong> SQL Injection Bypass — <code>?account_id=1042' OR 1=1--</code>
+                  </span>
+                </label>
+              </div>
+
+              <div class="lab-action">
+                <button class="btn btn-primary" id="launchExploitBtn">
+                  <i class="fas fa-biohazard"></i> Launch Exploit Payload
+                </button>
+                <button class="btn btn-secondary" id="resetExploitBtn">
+                  <i class="fas fa-redo"></i> Reset Lab
+                </button>
+              </div>
+
+              <!-- Simulated Terminal Console -->
+              <div class="lab-console">
+                <div class="console-header">
+                  <span><i class="fas fa-terminal"></i> Burp Proxy — Attack Log Console</span>
+                  <span class="text-mono" id="labStatusText" style="color: #a1a1aa;">STATUS: STANDBY</span>
+                </div>
+                <div class="console-body" id="labConsoleOutput">
+                  <div style="color: #64646f;">> Select an attack vector above and click [Launch Exploit Payload]...</div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- Resume CTA Banner -->
+    <section class="section">
+      <div class="container">
+        <div class="resume-banner holographic-card">
+          <h2 class="resume-title">READY FOR DEEP SECURITY COLLABORATION?</h2>
+          <p class="resume-desc">Whether you need web application penetration testing, vulnerability assessment, or security consultation, let's connect and secure your digital assets.</p>
+          <a href="contact.html" class="btn btn-primary">
+            <i class="fas fa-lock"></i> Access Contact Portal
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-content">
+      <div class="logo">
+        <span>Dhilip Kumar</span>
+        <span class="logo-badge">SEC_RES</span>
+      </div>
+      <div class="social-links">
+        <!-- SVG for Twitter/X guaranteed to render! -->
+        <a href="https://x.com/vankadhilip" target="_blank" rel="noopener noreferrer" class="social-icon" aria-label="X (Twitter)">
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+        </a>
+        <a href="https://www.linkedin.com/in/vanka-dhilip" target="_blank" rel="noopener noreferrer" class="social-icon" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+        <a href="https://github.com/Dhilip-7" target="_blank" rel="noopener noreferrer" class="social-icon" aria-label="GitHub"><i class="fab fa-github"></i></a>
+        <a href="https://www.chess.com/member/vanka_dhilip" target="_blank" rel="noopener noreferrer" class="social-icon" aria-label="Chess.com"><i class="fas fa-chess-knight text-yellow-400"></i></a>
+        <a href="mailto:vankadhilip@gmail.com" class="social-icon" aria-label="Email"><i class="fas fa-envelope"></i></a>
+      </div>
+      <p class="footer-text">&copy; 2026 Dhilip Kumar. Built with precision, cyber aesthetics, and security first.</p>
+    </div>
+  </footer>
+
+  <!-- Toast Notification -->
+  <div class="toast-container">
+    <div class="toast" id="toast">
+      <i class="fas fa-shield-alt text-green-400"></i>
+      <span id="toastMsg">Copied to clipboard!</span>
+    </div>
+  </div>
+
+  <!-- Javascript -->
+  <script src="./src/main.js"></script>
+</body>
+</html>
